@@ -1,2 +1,2 @@
-# guessing_name
-Respository for guessing names.
+# guessing_game
+Respository for a guessing game.
